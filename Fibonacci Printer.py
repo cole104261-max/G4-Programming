@@ -7,7 +7,17 @@ Instructor: Burgess
 
 def n_fibonacci():
     # Write your code here
-    x=int(input("input a non-negative whole number: "))
+    x=0
+    y=1
+    n=int(input("input a non-negative whole number: "))
+
+    for _ in range(n):
+        print(x)
+        x,y=y,x+y
+
+
+
+
 
 
 
