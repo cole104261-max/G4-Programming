@@ -12,4 +12,4 @@ Booleans = []
 Integers = []
 Strings = []
 
-
+input("")
