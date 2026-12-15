@@ -5,6 +5,24 @@ Created: <12/11/2026>
 Instructor: Burgess
 """
 
-L = []
-L2 =
+a = 0
 
+sum = 45
+
+m = 1
+
+grid = [
+      [1,2,3],
+      [4,5,6],
+      [7,8,9]
+       ]
+#print(grid)
+for i in range(len(grid)):
+    for j in range(len(grid[i])):
+        print(grid[i][j], end=" ")
+    print()
+
+for a in range(len(grid)):
+    for m in range(len(grid[a])):
+        print(grid[a][m], end=" ")
+    print()
