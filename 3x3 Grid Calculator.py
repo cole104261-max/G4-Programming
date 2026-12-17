@@ -7,8 +7,6 @@ Instructor: Burgess
 
 a = 0
 
-sum = 45
-
 m = 1
 
 grid = [
@@ -20,9 +18,13 @@ grid = [
 for i in range(len(grid)):
     for j in range(len(grid[i])):
         print(grid[i][j], end=" ")
+        a += grid[i][j]
+        m *= grid[i][j]
     print()
 
-for a in range(len(grid)):
-    for m in range(len(grid[a])):
-        print(grid[a][m], end=" ")
-    print()
+print("sum", a)
+print("product", m)
+
+
+
+
